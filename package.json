@@ -1,0 +1,35 @@
+{
+  "name": "chrome-remote-debug",
+  "version": "1.0.0",
+  "description": "Chrome 远程调试工具 - 使用 Puppeteer 连接 Chrome DevTools Protocol",
+  "main": "chrome_remote_debug.js",
+  "bin": {
+    "crd": "./chrome_remote_debug.js"
+  },
+  "scripts": {
+    "start": "node chrome_remote_debug.js",
+    "html": "node chrome_remote_debug.js html",
+    "get": "node chrome_remote_debug.js get",
+    "css": "node chrome_remote_debug.js css",
+    "eval": "node chrome_remote_debug.js eval",
+    "disconnect": "node chrome_remote_debug.js disconnect"
+  },
+  "keywords": [
+    "chrome",
+    "puppeteer",
+    "devtools",
+    "debug",
+    "automation",
+    "cdp"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "protobufjs": "^8.0.0",
+    "puppeteer": "^24.39.1",
+    "ws": "^8.19.0"
+  }
+}
